@@ -16,6 +16,7 @@
 | Roadmap visual | FigJam | https://www.figma.com/board/qRdb61VGZgBdqMamnNHGLM (seção "Roadmap") |
 | Backlog do MVP (prioridade + critérios de aceitação) | Trello | https://trello.com/b/7cTmmpaw/copiloto-cx-backlog-do-mvp |
 | Matriz de Riscos | Google Sheets | https://docs.google.com/spreadsheets/d/1PRSaScLN8vAS3tDZAMEbS4_WblgRbpHWTpoktnoe4JY/edit?usp=sharing |
+| Repositório com todos os arquivos | GitHub | https://github.com/greglopes/copiloto-cx |
 | Vídeo Pitch (até 4 min) | YouTube (não listado) | _[inserir link]_ |
 
 Todas as ferramentas usadas são gratuitas (custo zero).
